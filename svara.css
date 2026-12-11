@@ -272,12 +272,6 @@ h2 {
 }
 .bp-block { margin-top: 0; }
 
-/* The fifth block runs the width of the grid so the last row is not left
-   half empty. No rule above it and no extra space: it is the end of the
-   same thought, not a footnote to it, so it keeps the rhythm of the four
-   above and simply reads wider. */
-.bp-block-wide { grid-column: 1 / -1; }
-
 /* the "so what" of the four blocks, set apart from them */
 .bp-close {
   margin-top: 40px;
