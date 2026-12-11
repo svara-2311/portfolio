@@ -267,6 +267,12 @@ h2 {
 .bp-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
+  /* Read the way a page of columns is read: down the left one first, then
+     down the right. Three rows is five blocks over two columns, rounded up;
+     it is written out because this section's blocks are in the markup rather
+     than built by script. Change the count if a sixth is ever added. */
+  grid-auto-flow: column;
+  grid-template-rows: repeat(3, auto);
   gap: 30px 56px;
   margin-top: 44px;
 }
@@ -2125,7 +2131,11 @@ body.page-resume #resume .section-inner { width: min(1060px, 100%); }
   .bc-line { font-size: 13px; }
   #off-shift .pieces { grid-template-columns: 1fr; gap: 22px; }
   .pieces { padding-left: 0; border-left: none; gap: 22px; }
-  .bp-grid { grid-template-columns: 1fr; gap: 26px; }
+  /* one column, so the blocks simply run in order again */
+  .bp-grid {
+    grid-template-columns: 1fr; gap: 26px;
+    grid-auto-flow: row; grid-template-rows: none;
+  }
   .section-compact { padding-top: 12vh; padding-bottom: 8vh; }
 }
 
