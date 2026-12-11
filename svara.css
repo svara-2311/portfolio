@@ -272,14 +272,11 @@ h2 {
 }
 .bp-block { margin-top: 0; }
 
-/* the fifth block is the closing note, so it runs the width of the grid and
-   is ruled off from the four above it rather than sitting in a half-width
-   row of its own */
-.bp-block-wide {
-  grid-column: 1 / -1;
-  padding-top: 26px;
-  border-top: 1px solid rgba(58, 90, 128, 0.26);
-}
+/* The fifth block runs the width of the grid so the last row is not left
+   half empty. No rule above it and no extra space: it is the end of the
+   same thought, not a footnote to it, so it keeps the rhythm of the four
+   above and simply reads wider. */
+.bp-block-wide { grid-column: 1 / -1; }
 
 /* the "so what" of the four blocks, set apart from them */
 .bp-close {
@@ -2135,7 +2132,6 @@ body.page-resume #resume .section-inner { width: min(1060px, 100%); }
   #off-shift .pieces { grid-template-columns: 1fr; gap: 22px; }
   .pieces { padding-left: 0; border-left: none; gap: 22px; }
   .bp-grid { grid-template-columns: 1fr; gap: 26px; }
-  .bp-block-wide { padding-top: 22px; }
   .section-compact { padding-top: 12vh; padding-bottom: 8vh; }
 }
 
